@@ -1,0 +1,17 @@
+# Notes de travail et environnements locaux
+CLAUDE.md
+.claude/
+.venv/
+prototype/
+__pycache__/
+
+# Trop lourd pour le dépôt (voir README) ou fabriqué par installer/build.py
+app/ffmpeg/
+installer/build/
+installer/sortie/
+
+# Par sécurité : jamais de souvenirs dans le dépôt
+*.zip
+*.mp4
+*.mov
+.local_memories/

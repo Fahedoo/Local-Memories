@@ -1,0 +1,13 @@
+Local Memories utilise des logiciels libres, livrés avec l'application :
+
+- FFmpeg 9.1, compilation « essentials » de gyan.dev, licence GPL v3 (texte complet dans le dossier ffmpeg).
+  Utilisé comme programme séparé (ffmpeg.exe). Sources : https://ffmpeg.org/download.html
+  et https://github.com/FFmpeg/FFmpeg ; détails de la compilation : https://www.gyan.dev/ffmpeg/builds/
+- Qt 6 et PySide6, licence LGPL v3. Bibliothèques séparées, remplaçables dans le dossier _internal/PySide6.
+  Sources : https://download.qt.io/ - Licence : https://www.gnu.org/licenses/lgpl-3.0.html
+  Qt WebEngine contient Chromium (licence BSD et autres). Qt Multimedia contient FFmpeg (LGPL v2.1).
+- Python, licence PSF : https://docs.python.org/3/license.html
+- certifi (certificats de Mozilla), licence MPL 2.0 : https://github.com/certifi/python-certifi
+- Pillow, licence MIT-CMU : https://github.com/python-pillow/Pillow/blob/main/LICENSE
+
+Snapchat et Memories sont des marques de Snap Inc. Cette application n'est ni affiliée à Snap Inc. ni approuvée par elle.
