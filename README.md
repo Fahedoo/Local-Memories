@@ -6,8 +6,12 @@ Une application Windows pour garder et revoir ses Snapchat Memories sur son PC, 
 
 ## Télécharger
 
-**[Télécharger l'installateur](https://github.com/Fahedoo/local-memories/releases/latest/download/Installer-Local-Memories.exe)**
+<img src="https://img.icons8.com/color/48/windows-11.png" width="16" height="16" alt="Windows"> **[Télécharger l'installateur](https://github.com/Fahedoo/local-memories/releases/latest/download/Installer-Local-Memories.exe)**
 (Windows 10 version 1809 ou plus récent, ou Windows 11, en 64 bits)
+
+<img src="https://cdn.simpleicons.org/apple/FFFFFF" width="16" height="16" alt="Apple"> Version Mac bientôt disponible.
+
+
 
 Ce petit fichier télécharge la dernière version (environ 160 Mo) et l'installe, sans droits administrateur.
 Pour un PC sans Internet, prends plutôt `Local-Memories-Setup-….exe` sur la
