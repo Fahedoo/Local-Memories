@@ -22,8 +22,33 @@ L'application n'est pas signée : Windows peut afficher « Windows a protégé v
 
 ## Utiliser
 
-1. Demande l'export de tes données à Snapchat, en incluant les Memories, puis télécharge les fichiers ZIP.
-2. Ouvre Local Memories et dépose tous les ZIP dans la fenêtre.
+### 1. Récupérer ses Memories chez Snapchat
+
+L'export est gratuit. Le plus simple est de tout faire depuis ton PC :
+
+1. Connecte-toi sur [accounts.snapchat.com](https://accounts.snapchat.com), puis clique sur **Mes données**.
+   (Sur téléphone : ton profil, puis Réglages ⚙️, puis **Mes données**.)
+2. Active **Exporter vos souvenirs** : c'est l'option qui ajoute tes photos et vidéos au fichier.
+3. Clique sur **Demander uniquement des souvenirs**.
+4. Choisis la période. Pour tout récupérer, désactive le filtre par date.
+5. Vérifie l'adresse e-mail affichée, car c'est là que Snapchat te préviendra, puis clique sur **Envoyer**.
+6. Attends l'e-mail de Snapchat. Il arrive en général sous 7 jours, parfois plus si tu as beaucoup de souvenirs.
+7. Retourne dans **Mes données**, clique sur **Voir les exportations**, puis sur **Télécharger**.
+
+À savoir :
+
+- **Il peut y avoir plusieurs ZIP.** Télécharge-les tous, sinon il te manquera des souvenirs.
+- **N'attends pas trop** pour les télécharger : l'export peut ne plus être disponible au bout d'un moment.
+- **Prévois de la place** : il faut celle des ZIP, plus à peu près autant pour les souvenirs importés.
+- **Ne supprime rien sur Snapchat** avant d'avoir vérifié que tout est bien dans Local Memories.
+
+Les noms des boutons peuvent changer. En cas de doute, suis
+[l'aide officielle de Snapchat](https://help.snapchat.com/hc/fr-fr/articles/7012305371156).
+
+### 2. Les importer dans Local Memories
+
+1. Ouvre Local Memories et clique sur **Importer**.
+2. Dépose tous les ZIP en même temps, **sans les décompresser**.
 3. C'est tout. Les ZIP d'origine ne sont jamais modifiés.
 
 ## Fonctions
